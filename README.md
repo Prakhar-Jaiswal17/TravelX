@@ -1,0 +1,1 @@
+This is the first project I made after learning HTML and CSS to intermediate level. This was also my first project I made in a hackathon. I made this project in a local hackathon organized by seniors of the dev club which also acted as an enterance exam for the dev club of my college. This hackathon lasted for 3 hours so I made this project within 3 hours.
